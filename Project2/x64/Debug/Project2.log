@@ -1,0 +1,15 @@
+﻿  Auto.cpp
+  main.cpp
+C:\SP_CV_3\Project2\Project2\main.cpp(35,41): error C2039: VratAktualniRychlost není členem: Auto.
+  Generování kódu...
+      C:\SP_CV_3\Project2\Project2\Auto.h(7,7):
+      viz deklarace: Auto
+      C:\SP_CV_3\Project2\Project2\main.cpp(35,41):
+      kontext vytváření instancí šablony (první nejstarší) je
+          C:\SP_CV_3\Project2\Project2\main.cpp(49,9):
+          Zobrazit odkaz na kompilované vytváření instancí funkce šablona void OvladejVozidlo<Auto>(Vozidlo &,int)
+          with
+          [
+              Vozidlo=Auto
+          ]
+  
